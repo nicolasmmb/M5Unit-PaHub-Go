@@ -4,7 +4,7 @@ Driver Go do **Unit PaHub v2.1** (SKU U040-B-V21, chip **PCA9548A**).
 100% Go, sem C, sem CGo, sem Arduino.
 
 - Módulo: `github.com/nicolasmmb/M5Unit-PaHub-Go`
-- Diretório: `/Users/nicolas.mmb/__DEV__/M5Unit-PaHub-Go`
+- Diretório: `/Users/nicolas.mmb/__DEV__/m5-libs/M5Unit-PaHub-Go`
 - Regra da família: `docs/LIB-CREATION-GUIDE.md` (inclui seção 0.1, agnóstico)
 - Estado: implementação
 
